@@ -6,6 +6,8 @@ A dark, muted forest theme for [Omarchy](https://omarchy.org), pairing deep moss
 
 ![Moonwood terminal view (fastfetch and btop)](screenshots/moonwood-terminal.jpg)
 
+![Moonwood app launcher](screenshots/moonwood-launcher.jpg)
+
 ## Installation
 
 ```bash
