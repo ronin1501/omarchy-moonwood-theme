@@ -2,6 +2,8 @@
 
 A dark, muted forest theme for [Omarchy](https://omarchy.org), pairing deep moss-charcoal surfaces with sage greens, soft lichen yellows, and cool mist highlights.
 
+![Moonwood preview](preview.png)
+
 ## Installation
 
 ```bash
