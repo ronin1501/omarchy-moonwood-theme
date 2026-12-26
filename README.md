@@ -36,7 +36,6 @@ omarchy theme set "Moonwood"
 ## Credits
 
 - Wallpaper (`backgrounds/1-moonwood.webp`): optimized from Wallhaven (`qr5wd7`).
-- Palette originally generated with Aether for Omarchy v4.
 
 ## License
 
