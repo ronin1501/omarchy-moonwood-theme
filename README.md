@@ -36,7 +36,8 @@ omarchy theme set "Moonwood"
 ## Credits
 
 - Wallpaper (`backgrounds/1-moonwood.webp`): optimized from Wallhaven (`qr5wd7`).
+- Additional wallpapers (`backgrounds/2-moonlit-courtyard.webp` – `backgrounds/6-wisteria-ruins.webp`): generated for this theme with Google Gemini.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). The license covers the theme configuration files in this repository; rights to the included wallpaper remain with its original creator.
+MIT — see [LICENSE](LICENSE). The license covers the theme configuration files in this repository; rights to the Wallhaven wallpaper remain with its original creator.
